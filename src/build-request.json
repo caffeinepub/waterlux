@@ -1,0 +1,59 @@
+{
+  "kind": "build_request",
+  "title": "Replace AURA LUXE site logo with user-provided logo",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-12",
+      "text": "Add the user-uploaded company logo image to the frontend as a static generated asset and update the site to use it as the primary brand logo everywhere the logo is rendered (at minimum the header logo in SiteHeader). Replace the currently referenced header logo file \"/assets/generated/aura-luxe-logo.dim_512x192.png\" with the new uploaded logo asset, ensuring no broken image links.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ],
+        "quotes": [
+          "use this logo for the company"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The uploaded logo exists under frontend/public/assets/generated using the filename specified in this build request.",
+        "The header logo in frontend/src/components/layout/SiteHeader.tsx renders the uploaded logo (not /assets/generated/aura-luxe-logo.dim_512x192.png).",
+        "Navigation and layout are unaffected and no missing-image placeholders appear in the header on desktop and mobile."
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "text": "Add a favicon using the same user-provided logo (or a derived square/favicon-friendly variant) and reference it from frontend/index.html so the browser tab shows the new logo.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ],
+        "quotes": [
+          "use this logo for the company"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A favicon asset derived from the uploaded logo exists under frontend/public/assets/generated using the filename specified in this build request.",
+        "frontend/index.html includes appropriate <link rel=\"icon\" ...> tag(s) pointing to the generated favicon asset.",
+        "Reloading the app shows the new favicon in the browser tab."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit files under frontend/src/components/ui (read-only UI components).",
+    "Do not modify any files listed in frontend.immutablePaths in SYSTEM_CONTEXT."
+  ],
+  "nonGoals": [
+    "Changing brand name text (AURA LUXE) across the site.",
+    "Redesigning the overall theme, layout, or navigation beyond updating logo/favicons.",
+    "Backend changes or data model changes."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Circular black logo with gold wordmark \"AuraLuxe\" and tagline \"Redefine Your Beauty\" (aura-luxe-logo-user.dim_512x512.png)",
+      "Square favicon version of the same circular black-and-gold logo (aura-luxe-favicon.dim_128x128.png)"
+    ],
+    "edits": []
+  }
+}

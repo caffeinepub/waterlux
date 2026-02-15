@@ -1,0 +1,49 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Replace AURA LUXE site logo and favicon with user-provided logo assets",
+  "requirements": [
+    {
+      "id": "REQ-12",
+      "summary": "Add the user-provided company logo as a generated static asset and update the header to render it as the primary brand logo (replacing the previously referenced logo path).",
+      "acceptanceCriteria": [
+        "The uploaded logo exists under frontend/public/assets/generated using the filename specified in this build request.",
+        "The header logo in frontend/src/components/layout/SiteHeader.tsx renders the uploaded logo (not /assets/generated/aura-luxe-logo.dim_512x192.png).",
+        "Navigation and layout are unaffected and no missing-image placeholders appear in the header on desktop and mobile."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/aura-luxe-logo-user.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the user-provided company logo as a static generated asset at this exact path/filename so it can be referenced by the UI."
+        },
+        {
+          "path": "frontend/src/components/layout/SiteHeader.tsx",
+          "operation": "modify",
+          "description": "Replace the current header logo image src that references /assets/generated/aura-luxe-logo.dim_512x192.png with the new static asset /assets/generated/aura-luxe-logo-user.dim_512x512.png, ensuring the header remains responsive and no broken image links appear."
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Add a favicon derived from the user-provided logo and reference it from the HTML entry point so the browser tab shows the new logo.",
+      "acceptanceCriteria": [
+        "A favicon asset derived from the uploaded logo exists under frontend/public/assets/generated using the filename specified in this build request.",
+        "frontend/index.html includes appropriate <link rel=\"icon\" ...> tag(s) pointing to the generated favicon asset.",
+        "Reloading the app shows the new favicon in the browser tab."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/aura-luxe-favicon.dim_128x128.png",
+          "operation": "create",
+          "description": "Add the generated square/favicon-friendly variant of the logo as a static asset at this exact path/filename for use as the browser favicon."
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Add/Update favicon <link rel=\"icon\" ...> tag(s) to reference /assets/generated/aura-luxe-favicon.dim_128x128.png so the browser tab displays the new favicon after reload."
+        }
+      ]
+    }
+  ]
+}

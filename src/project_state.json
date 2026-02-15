@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 9,
+  "summary": "Build a website for the AURA LUXE shop featuring a ladies fashion collection (kurtis, lehenga, kurti sets, three-piece, cotton sets, party wear, traditional wear, sarees, etc.).",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Circular black logo with gold wordmark \"AuraLuxe\" and tagline \"Redefine Your Beauty\" (aura-luxe-logo-user.dim_512x512.png)\n- Square favicon version of the same circular black-and-gold logo (aura-luxe-favicon.dim_128x128.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-multi-page-marketing-catalog-website-for-the-shop-name-waterlux-that-showcases-ladies-fashion-collections-kurti-lehenga-kurti-set-three-piece-cotton-set-normal-kurtis-party-wear-traditional-wear-sarees-with-clear-navigation-and-responsive-layout",
+      "title": "Create a multi-page marketing/catalog website for the shop name \"Waterlux\" that showcases ladies fashion collections (kurti, lehenga, kurti set, three-piece, cotton set, normal kurtis, party wear, traditional wear, sarees) with clear navigation and responsive layout.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-collections-browsing-experience-a-category-list-page-and-per-category-product-grid-with-client-side-search-and-basic-filters-category-price-range-if-present-and-a-new-featured-toggle-if-present",
+      "title": "Implement a Collections browsing experience: a category list page and per-category product grid with client-side search and basic filters (category, price range if present, and a \"New\"/\"Featured\" toggle if present).",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-product-detail-page-that-shows-key-product-information-name-category-price-description-images-and-a-clear-call-to-action-to-contact-the-shop-e-g-inquire-on-contact-page",
+      "title": "Add a product detail page that shows key product information (name, category, price, description, images) and a clear call-to-action to contact the shop (e.g., \"Inquire on Contact page\").",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-about-and-contact-pages-for-waterlux-contact-page-must-include-a-form-name-phone-email-message-that-submits-to-the-backend-and-shows-success-error-feedback",
+      "title": "Create About and Contact pages for Waterlux. Contact page must include a form (name, phone/email, message) that submits to the backend and shows success/error feedback.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-choose-and-apply-a-coherent-visual-theme-for-waterlux-colors-typography-spacing-components-consistent-across-all-pages-do-not-use-a-blue-purple-primary-palette",
+      "title": "Choose and apply a coherent visual theme for Waterlux (colors, typography, spacing, components) consistent across all pages. Do not use a blue/purple primary palette.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-required-generated-brand-assets-logo-and-hero-banner-as-static-images-under-frontend-public-assets-generated-and-use-them-in-the-ui-logo-in-header-hero-banner-on-home",
+      "title": "Add the required generated brand assets (logo and hero/banner) as static images under frontend/public/assets/generated and use them in the UI (logo in header, hero/banner on home).",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-all-user-facing-branding-text-from-waterlux-to-aura-luxe-across-the-frontend-page-headings-body-copy-footer-copyright-brand-block-image-alt-text-and-browser-tab-title",
+      "title": "Update all user-facing branding text from \"Waterlux\" to \"AURA LUXE\" across the frontend (page headings, body copy, footer copyright/brand block, image alt text, and browser tab title).",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-references-to-waterlux-branded-static-image-assets-with-new-aura-luxe-branded-assets-under-frontend-public-assets-generated-and-ensure-the-header-logo-and-home-hero-banner-render-the-new-filenames",
+      "title": "Replace references to Waterlux branded static image assets with new AURA LUXE branded assets under frontend/public/assets/generated, and ensure the header logo and home hero banner render the new filenames.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-a-set-of-premium-black-and-gold-themed-product-style-images-for-the-aura-luxe-catalog-as-static-assets-under-frontend-public-assets-generated-using-the-filenames-specified-in-this-build-request",
+      "title": "Generate a set of premium, black-and-gold themed product-style images for the AURA LUXE catalog as static assets under frontend/public/assets/generated, using the filenames specified in this build request.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-product-image-rendering-so-that-product-cards-and-the-product-detail-page-display-an-appropriate-generated-product-style-image-based-on-product-category-name-mapping-on-the-frontend-instead-of-always-showing-the-no-image-available-placeholder",
+      "title": "Update the product image rendering so that product cards and the product detail page display an appropriate generated product-style image (based on product category/name mapping on the frontend) instead of always showing the \"No image available\" placeholder.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-user-uploaded-company-logo-image-to-the-frontend-as-a-static-generated-asset-and-update-the-site-to-use-it-as-the-primary-brand-logo-everywhere-the-logo-is-rendered-at-minimum-the-header-logo-in-siteheader-replace-the-currently-referenced-header-logo-file-assets-generated-aura-luxe-logo-dim-512x192-png-with-the-new-uploaded-logo-asset-ensuring-no-broken-image-links",
+      "title": "Add the user-uploaded company logo image to the frontend as a static generated asset and update the site to use it as the primary brand logo everywhere the logo is rendered (at minimum the header logo in SiteHeader). Replace the currently referenced header logo file \"/assets/generated/aura-luxe-logo.dim_512x192.png\" with the new uploaded logo asset, ensuring no broken image links.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-favicon-using-the-same-user-provided-logo-or-a-derived-square-favicon-friendly-variant-and-reference-it-from-frontend-index-html-so-the-browser-tab-shows-the-new-logo",
+      "title": "Add a favicon using the same user-provided logo (or a derived square/favicon-friendly variant) and reference it from frontend/index.html so the browser tab shows the new logo.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a website for the Waterlux shop to showcase and organize the ladies fashion collection (kurtis, lehenga, sets, party/traditional wear, sarees, etc.).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Add a backend catalog data model for products and categories and expose read-only endpoints for the frontend to fetch categories and product lists/details. Seed the catalog with a small set of sample items covering the user-listed categories so the UI is not empty.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Replace the current site logo with the user-provided company logo and ensure it is used consistently in the header (and any other branded locations such as favicon/metadata if applicable).",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "AURA LUXE",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

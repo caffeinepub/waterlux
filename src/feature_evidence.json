@@ -1,0 +1,41 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-add-the-user-uploaded-company-logo-image-to-the-frontend-as-a-static-generated-asset-and-update-the-site-to-use-it-as-the-primary-brand-logo-everywhere-the-logo-is-rendered-at-minimum-the-header-logo-in-siteheader-replace-the-currently-referenced-header-logo-file-assets-generated-aura-luxe-logo-dim-512x192-png-with-the-new-uploaded-logo-asset-ensuring-no-broken-image-links",
+      "featureTitle": "Add the user-uploaded company logo image to the frontend as a static generated asset and update the site to use it as the primary brand logo everywhere the logo is rendered (at minimum the header logo in SiteHeader). Replace the currently referenced header logo file \"/assets/generated/aura-luxe-logo.dim_512x192.png\" with the new uploaded logo asset, ensuring no broken image links.",
+      "files": [
+        "frontend/src/components/layout/SiteHeader.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-favicon-using-the-same-user-provided-logo-or-a-derived-square-favicon-friendly-variant-and-reference-it-from-frontend-index-html-so-the-browser-tab-shows-the-new-logo",
+      "featureTitle": "Add a favicon using the same user-provided logo (or a derived square/favicon-friendly variant) and reference it from frontend/index.html so the browser tab shows the new logo.",
+      "files": [
+        "frontend/index.html"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, defining all routes (home, collections, category, product detail, about, contact) and wrapping them in a layout with header, footer, and toast notifications using the Outlet component correctly.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for fetching categories, products, individual product details, and submitting contact forms from the backend actor.",
+  "frontend/src/components/layout/SiteHeader.tsx": "Responsive site header with the new circular AURA LUXE logo, desktop navigation menu, and mobile sheet menu for smaller screens.",
+  "frontend/src/components/layout/SiteFooter.tsx": "Site footer with AURA LUXE brand information, quick links, social media icons, and attribution to caffeine.ai with UTM tracking.",
+  "frontend/src/pages/HomePage.tsx": "Home page featuring hero section with AURA LUXE banner image, featured category cards, and call-to-action sections to browse collections.",
+  "frontend/src/pages/CollectionsPage.tsx": "Collections landing page displaying all available fashion categories (Kurti, Lehenga, Sarees, etc.) as clickable cards.",
+  "frontend/src/pages/CategoryPage.tsx": "Category browsing page with search functionality and product grid filtered by selected category.",
+  "frontend/src/pages/ProductDetailPage.tsx": "Product detail page showing product image, name, category, price, description, and contact CTA button.",
+  "frontend/src/pages/AboutPage.tsx": "About page with AURA LUXE brand story, values (quality, customer care, trust), and collection overview.",
+  "frontend/src/pages/ContactPage.tsx": "Contact page with validated form (name, email/phone, message) and contact information cards, using react-hook-form and sonner for feedback.",
+  "frontend/src/components/catalog/ProductGrid.tsx": "Reusable responsive grid component for displaying product cards in a consistent layout.",
+  "frontend/src/components/catalog/ProductCard.tsx": "Individual product card component with image, category badge, name, description, and price, linking to product detail page.",
+  "frontend/src/components/catalog/ProductImage.tsx": "Product image component that uses the resolver to display actual product images from static assets when available, falling back to the placeholder UI (icon and \"No image available\" text) when no mapping matches.",
+  "frontend/src/index.css": "Global styles with OKLCH color system using ivory/cream and charcoal base colors with emerald primary accent for boutique luxury aesthetic.",
+  "frontend/tailwind.config.js": "Tailwind configuration with custom font families, extended color tokens, border radius, and elegant shadow utilities for boutique design.",
+  "frontend/index.html": "HTML entry point with updated favicon link pointing to the new AURA LUXE logo and page title set to \"AURA LUXE\".",
+  "frontend/src/lib/productImageResolver.ts": "Frontend-only resolver that maps product categories (Kurti, Lehenga, Saree, Party Wear, Three Piece, Cotton Set) to their corresponding generated static image assets under /assets/generated, returning undefined when no match exists."
+}

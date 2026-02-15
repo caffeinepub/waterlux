@@ -1,0 +1,55 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-15T14:40:54.708Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 2,
+    "implemented": 2,
+    "items": [
+      {
+        "id": "REQ-12",
+        "summary": "Add the user-uploaded company logo image to the frontend as a static generated asset and update the site to use it as the primary brand logo everywhere the logo is rendered (at minimum the header logo in SiteHeader). Replace the currently referenced header logo file \"/assets/generated/aura-luxe-logo.dim_512x192.png\" with the new uploaded logo asset, ensuring no broken image links.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/public/assets/generated/aura-luxe-logo-user.dim_512x512.png",
+          "frontend/src/components/layout/SiteHeader.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/public/assets/generated/aura-luxe-logo-user.dim_512x512.png",
+          "frontend/src/components/layout/SiteHeader.tsx"
+        ]
+      },
+      {
+        "id": "REQ-13",
+        "summary": "Add a favicon using the same user-provided logo (or a derived square/favicon-friendly variant) and reference it from frontend/index.html so the browser tab shows the new logo.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/public/assets/generated/aura-luxe-favicon.dim_128x128.png",
+          "frontend/index.html"
+        ],
+        "matchedFiles": [
+          "frontend/public/assets/generated/aura-luxe-favicon.dim_128x128.png",
+          "frontend/index.html"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/index.html",
+    "frontend/public/assets/generated/aura-luxe-favicon.dim_128x128.png",
+    "frontend/public/assets/generated/aura-luxe-logo-user.dim_512x512.png",
+    "frontend/src/components/layout/SiteHeader.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

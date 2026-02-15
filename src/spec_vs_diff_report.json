@@ -1,0 +1,49 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-15T14:40:54.705Z",
+  "summary": "Header logo source and favicon link were updated to point to the requested new asset filenames, but the actual image assets themselves are not shown as added in the diff summary. Some additional non-requested metadata/state files were also modified.",
+  "missing_requirements": [
+    {
+      "id": "REQ-12",
+      "requirement": "Add the user-uploaded company logo image as a static generated asset under frontend/public/assets/generated with the specified filename (aura-luxe-logo-user.dim_512x512.png).",
+      "reason": "The diff summary shows no added files, so there is no evidence that the new logo image file was actually added under frontend/public/assets/generated.",
+      "evidence": [
+        "File diff summary: \"Added: 0\"",
+        "frontend/src/components/layout/SiteHeader.tsx (references /assets/generated/aura-luxe-logo-user.dim_512x512.png but does not add the asset)"
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "requirement": "Add a favicon asset under frontend/public/assets/generated with the specified filename (aura-luxe-favicon.dim_128x128.png).",
+      "reason": "The diff summary shows no added files, so there is no evidence that the favicon image file was actually added under frontend/public/assets/generated.",
+      "evidence": [
+        "File diff summary: \"Added: 0\"",
+        "frontend/index.html (references /assets/generated/aura-luxe-favicon.dim_128x128.png but does not add the asset)"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Modified frontend-file-summaries.txt (documentation/summary file) beyond the requested logo/favicon changes.",
+      "reason": "BuildRequest only asks for updating logo usage and favicon reference/assets; it does not request updating repository summary/documentation files.",
+      "evidence": [
+        "frontend-file-summaries.txt"
+      ]
+    },
+    {
+      "description": "Modified project_state.json (project metadata/state).",
+      "reason": "BuildRequest does not request any project state/metadata updates; only frontend asset usage and favicon link updates.",
+      "evidence": [
+        "project_state.json"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/index.html",
+    "frontend/src/components/layout/SiteHeader.tsx",
+    "project_state.json"
+  ]
+}
